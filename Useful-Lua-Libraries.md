@@ -9,3 +9,8 @@
 [Moses](http://yonaba.github.io/Moses/) - Table Methods Library
 
 [penlight](https://github.com/stevedonovan/Penlight) - Misc Utilities
+
+
+# Lua Bindings
+
+[lpeg](http://www.inf.puc-rio.br/~roberto/lpeg/lpeg.html) - Parsing Expression Grammer and Regular Expression Libraries
