@@ -13,4 +13,4 @@
 
 # Lua Bindings
 
-[lpeg](http://www.inf.puc-rio.br/~roberto/lpeg/) - Parsing Expression Grammer and Regular Expression Libraries
+[lpeg](http://www.inf.puc-rio.br/~roberto/lpeg/) - Parsing Expression Grammar and Regular Expression Libraries
