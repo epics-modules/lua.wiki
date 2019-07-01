@@ -10,6 +10,7 @@
 
 [penlight](https://github.com/stevedonovan/Penlight) - Misc Utilities
 
+[json](https://github.com/rxi/json.lua) - JSON parser and encoder
 
 # Lua Bindings
 
